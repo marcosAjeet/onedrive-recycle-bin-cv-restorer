@@ -1,0 +1,67 @@
+window:
+  title_keywords:
+  - OneDrive
+  - Recycle bin
+  browser_keywords:
+  - Edge
+  viewport_roi:
+    left: 90
+    top: 185
+    width: 1810
+    height: 835
+  require_foreground: true
+vision:
+  match_threshold: 0.82
+  checkbox_threshold: 0.78
+  dialog_threshold: 0.8
+  scales:
+  - 1.0
+  nms_iou_threshold: 0.35
+  use_grayscale: true
+  ocr_engine: rapidocr
+  ocr_min_confidence: 0.6
+strategy:
+  mode: select_all
+  max_batch_size: 100
+  use_shift_click_range: false
+  hover_sweep_enabled: true
+  hover_sweep_x_ratio: 0.045
+  hover_sweep_steps: 14
+  conflict_action: keep_both
+  allow_restore_all: false
+  refresh_after_batch: true
+  empty_confirm_refreshes: 2
+safety:
+  forbidden_button_labels:
+  - delete
+  - empty recycle bin
+  - empty
+  - permanently
+  required_restore_labels:
+  - restore
+  max_consecutive_errors: 5
+  max_stalls_before_refresh: 3
+  refresh_cooldown_seconds: 15.0
+  roi_edge_margin_px: 4
+timing:
+  action_delay_min_s: 0.02
+  action_delay_max_s: 0.05
+  after_select_wait_s: 0.15
+  after_restore_click_wait_s: 0.15
+  dialog_poll_interval_s: 0.15
+  dialog_wait_timeout_s: 0.8
+  completion_poll_interval_s: 0.2
+  completion_timeout_s: 45.0
+  scroll_wait_s: 0.45
+  scroll_amount: -450
+  after_refresh_wait_s: 1.2
+  page_load_timeout_s: 10.0
+  backoff_base_s: 2.0
+  backoff_max_s: 30.0
+hotkeys:
+  pause_resume: f9
+  emergency_stop: f12
+paths:
+  templates_dir: templates
+  logs_dir: logs
+  calibration_file: templates/calibration.json

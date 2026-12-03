@@ -1,0 +1,16 @@
+{
+  "viewport_roi": {
+    "left": 90,
+    "top": 185,
+    "width": 1810,
+    "height": 835
+  },
+  "templates": [
+    "empty_bin_indicator",
+    "name_header",
+    "restore_button",
+    "row_checkbox"
+  ],
+  "source": "screen.png.png + refresh.png.png",
+  "resolution": "1920x1080"
+}
